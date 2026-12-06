@@ -91,7 +91,9 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 
 ## 7. Próximos passos sugeridos
 
-1. Criar o **repositório do sistema** (separado desta especificação) e o esqueleto do framework (`src/Kernel`, `composer.json`, bibliotecas da [§11 do doc 16](16-framework-proprio.md)).
-2. Subir o **kernel + auth + RBAC + auditoria** (a fundação) com um módulo "olá mundo".
-3. Implementar o **módulo Associados** (com categorias e dependentes), depois o **Portal**.
+1. Criar o **repositório do sistema** (separado desta especificação) e o esqueleto do framework (`src/Kernel`, `composer.json`, bibliotecas da [§11 do doc 16](16-framework-proprio.md)). ✅
+2. Subir o **kernel + auth + RBAC + auditoria** (a fundação) com um módulo "olá mundo". ✅
+3. Implementar o **módulo Associados** (com categorias e dependentes) ✅, depois o **Portal**. ⏳
 4. Fechar o MVP pela Definition of Done e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
+
+> **Estado:** itens 1–2 e o cadastro de Associados do item 3 estão **feitos** no repositório `processamentohtc/sistema-clube` (core do framework + módulo Associados, com testes). Falta o **Portal** e a edição/exclusão para fechar o MVP. Ordem completa em [18](18-ordem-de-construcao.md).

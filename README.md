@@ -36,6 +36,7 @@ O LivreOS é licenciado sob **AGPL-3.0**. Este repositório e o sistema a ser co
 | 15 | [Auditoria](docs/15-auditoria.md) | Trilha obrigatória, banco separado, formato legível |
 | 16 | [Framework próprio](docs/16-framework-proprio.md) | Stack decidida: PHP + framework próprio (PSR/DDD/data-driven) |
 | 17 | [MVP](docs/17-mvp.md) | Primeiro recorte a construir e critérios de pronto |
+| 18 | [Ordem de construção](docs/18-ordem-de-construcao.md) | Quais módulos construir primeiro e por quê |
 
 ---
 
@@ -55,4 +56,5 @@ O LivreOS é licenciado sob **AGPL-3.0**. Este repositório e o sistema a ser co
 | Especificação funcional | ✅ documentada |
 | Decisão de stack do novo sistema | ✅ PHP + framework próprio (ver [16](docs/16-framework-proprio.md)) |
 | Escopo do MVP | ✅ definido (ver [17](docs/17-mvp.md)) |
-| Implementação | ⏳ não iniciada |
+| Ordem de construção | ✅ definida (ver [18](docs/18-ordem-de-construcao.md)) |
+| Implementação | 🏗️ em andamento — core + módulo Associados (repo `processamentohtc/sistema-clube`) |
