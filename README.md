@@ -57,4 +57,4 @@ O LivreOS é licenciado sob **AGPL-3.0**. Este repositório e o sistema a ser co
 | Decisão de stack do novo sistema | ✅ PHP + framework próprio (ver [16](docs/16-framework-proprio.md)) |
 | Escopo do MVP | ✅ definido (ver [17](docs/17-mvp.md)) |
 | Ordem de construção | ✅ definida (ver [18](docs/18-ordem-de-construcao.md)) |
-| Implementação | ✅ **MVP completo** — core + Associados + Portal + Auditoria + API (token Bearer) + LGPD/acessibilidade (repo `processamentohtc/sistema-clube`). 🚧 **Fase 2 iniciada**: módulo **Eventos** (cadastro + divulgação pública); próximos: Inscrições → convidado por token → pagamento online |
+| Implementação | ✅ **MVP completo** — core + Associados + Portal + Auditoria + API (token Bearer) + LGPD/acessibilidade (repo `processamentohtc/sistema-clube`). 🚧 **Fase 2 em andamento**: módulos **Eventos** (cadastro + divulgação pública) e **Inscrições** (associado logado, pelo portal); próximos: convidado por token → pagamento online |
