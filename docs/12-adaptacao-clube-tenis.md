@@ -107,7 +107,9 @@ Implementar **a partir desta spec** (não copiando o LivreOS), sob **licença pr
 
 ## 9. Faseamento sugerido (MVP → completo)
 
-1. **MVP**: Associados + Categorias + Mensalidades + Portal do associado + RBAC + Auditoria.
-2. **Fase 2**: Eventos + Inscrições (associado e **convidado por token**) + cobrança online.
+1. **MVP**: Associados + Categorias + Dependentes + Portal do associado + RBAC + Auditoria (ver [17](17-mvp.md)).
+2. **Fase 2**: Eventos + Inscrições (associado e **convidado por token**) + cobrança online da taxa de evento.
 3. **Fase 3**: Reservas de quadra + notificações (e-mail/WhatsApp).
-4. **Fase 4**: App (API), relatórios avançados, integrações (gateway, controle de acesso físico).
+4. **Fase 4**: App (API), relatórios avançados, integrações (gateway, **sistema financeiro**, controle de acesso físico).
+
+> **Mensalidades/financeiro não entram no escopo de construção**: já são controladas pela empresa em outro sistema e pelo banco. A relação com o nosso sistema será por **integração** (consulta), não por reconstrução.

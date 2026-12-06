@@ -21,10 +21,12 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - **RF10** Evitar conflito de horário (dupla reserva).
 
 ### Financeiro
-- **RF11** Gerar **mensalidades** recorrentes por associado/categoria, com reajuste.
+> **Escopo:** **mensalidades e financeiro geral permanecem no sistema atual da empresa + banco** — não serão reconstruídos. O nosso sistema trata apenas a **taxa de evento** (Fase 2) e, no futuro, **integra** (consulta) o sistema financeiro. Os itens abaixo descrevem o modelo de referência; marcados com *(externo)* quando ficam fora da construção.
+
+- **RF11** *(externo)* Mensalidades recorrentes por associado/categoria — controladas pelo sistema financeiro atual; no nosso sistema, só via integração.
 - **RF12** Gerar **taxas** de inscrição/evento como contas a receber.
 - **RF13** Registrar **recebimentos** (PIX, cartão, dinheiro) e baixar títulos.
-- **RF14** Controlar **inadimplência** e refletir na situação do associado/acesso.
+- **RF14** Refletir a **situação de inadimplência** no acesso do associado — a situação tem origem no sistema financeiro atual (**integração**); o nosso sistema a consome para liberar/restringir.
 - **RF15** Classificar lançamentos por **plano de contas** e **centro de custo**; emitir relatórios.
 - **RF16** Integrar com **gateway de pagamento** (PIX/cartão) para cobrança online.
 
