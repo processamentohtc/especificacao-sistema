@@ -1,5 +1,7 @@
 # 14 — UX/UI, Acessibilidade, Linguagem e Eficiência
 
+> **Estado:** baseline de acessibilidade ✅ no layout implementado — `lang="pt-BR"`, skip-link "Pular para o conteúdo", `main` focável, foco sempre visível (`:focus-visible`), `prefers-reduced-motion`, fonte/contraste adequados, rótulos de formulário e mensagens com `role="alert"`. A verificação WCAG tela a tela (contraste, zoom, leitor de tela) segue como QA. Detalhes em `framework-docs/acessibilidade-e-lgpd.md`.
+
 Este documento define os **princípios de experiência** do sistema do clube. Eles não são "enfeite": são **requisitos de primeira classe**, no mesmo nível das regras de negócio, porque o público do clube é majoritariamente **leigo em tecnologia** e **exigente em padrão de atendimento**.
 
 > Regra geral: entre uma solução mais "poderosa" e uma mais **simples e previsível**, escolher a simples. O sistema deve parecer óbvio para quem nunca usou software de gestão.

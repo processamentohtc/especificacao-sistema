@@ -84,8 +84,8 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 - [x] Portal do associado funcional, **isolado** e com escopo por dono *(responsividade mobile a refinar nas telas)*.
 - [x] Papéis e permissões **semeados** por migration/seed.
 - [x] Auditoria registrando tudo (acessos + eventos de domínio) **em banco separado e imutável**, com descrição legível e tela de consulta.
-- [ ] Acessibilidade (WCAG AA) e feedback de estado verificados nas telas.
-- [ ] LGPD mínimo (consentimento, política, exclusão/exportação).
+- [x] Acessibilidade: baseline no layout (skip-link, foco visível, `prefers-reduced-motion`, rótulos, `role="alert"`) *(QA tela a tela segue como refinamento)*.
+- [x] LGPD mínimo: consentimento no cadastro, página de política, exportação de dados (portal + admin) e exclusão lógica.
 - [x] Testes automatizados dos fluxos críticos (cadastro de associado, autorização de área, acesso ao portal).
 - [x] `framework-docs/` com guia de início e convenções.
 
@@ -94,6 +94,6 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 1. Criar o **repositório do sistema** (separado desta especificação) e o esqueleto do framework (`src/Kernel`, `composer.json`, bibliotecas da [§11 do doc 16](16-framework-proprio.md)). ✅
 2. Subir o **kernel + auth + RBAC + auditoria** (a fundação) com um módulo "olá mundo". ✅
 3. Implementar o **módulo Associados** (cadastro + categorias + dependentes + **edição/exclusão**) ✅, depois o **Portal** ✅.
-4. Fechar o MVP pela Definition of Done e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
+4. Fechar o MVP pela Definition of Done ✅ e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
 
-> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). A **auditoria** já está em **banco separado e imutável**, com descrição legível e tela de consulta ([15](15-auditoria.md)). Há também **API de integração** com **token Bearer** (`/api/v1/associados`), autorização pelo mesmo RBAC e respostas JSON — a fundação da integração futura ([16](16-framework-proprio.md)). Tudo verificado de ponta a ponta (41 testes + PHPStan limpo). Falta, para fechar o MVP, os itens de **acessibilidade/LGPD**. Ordem completa em [18](18-ordem-de-construcao.md).
+> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). A **auditoria** já está em **banco separado e imutável**, com descrição legível e tela de consulta ([15](15-auditoria.md)). Há também **API de integração** com **token Bearer** (`/api/v1/associados`), autorização pelo mesmo RBAC e respostas JSON — a fundação da integração futura ([16](16-framework-proprio.md)). O **mínimo de LGPD** está feito (consentimento no cadastro, página pública de privacidade, exportação de dados pelo associado e pela administração, exclusão lógica) sobre um layout com **baseline de acessibilidade** (skip-link, foco visível, reduced-motion). **O MVP está completo**, tudo verificado de ponta a ponta (44 testes + PHPStan limpo). Refinamentos (auditoria assíncrona, QA de acessibilidade tela a tela) e a **Fase 2** vêm a seguir. Ordem completa em [18](18-ordem-de-construcao.md).

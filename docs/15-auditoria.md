@@ -80,6 +80,8 @@ Leitura de listas comuns (ex.: ver o catálogo de eventos) **não** precisa gera
 
 ## 7. LGPD
 
+> **Estado:** mínimo de LGPD ✅ implementado — consentimento no cadastro (com validação no servidor), página pública de Política de Privacidade (`/privacidade`), exportação de dados pelo associado (portal) e pela administração, e exclusão lógica que preserva o histórico. Detalhes em `framework-docs/acessibilidade-e-lgpd.md`.
+
 A trilha de auditoria **contém dados pessoais** (quem acessou o quê). Portanto:
 - Tem **base legal** (legítimo interesse / obrigação) e **retenção definida**.
 - É protegida com os mesmos cuidados dos demais dados (acesso restrito a quem tem permissão de auditoria).
