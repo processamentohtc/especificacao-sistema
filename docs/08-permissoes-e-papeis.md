@@ -67,7 +67,43 @@ No sistema de referência aparecem papéis como "vendedor" e "atendente" (operac
 | **Parceiro** (portal) | **externo**: inscrições específicas | acesso de fora |
 | **Convidado** | **público por token** (sem conta) ou conta mínima | inscrição em evento |
 
-## 6. Recomendações para o novo sistema
+## 6. RBAC centralizado × por módulo (análise)
+
+O sistema é **modular** e os módulos entram e saem (ver [03](03-sistema-de-plugins.md)). Surge a pergunta: o controle de acesso deve ser **centralizado** (um único motor de permissões no núcleo) ou **por módulo** (cada módulo com seu próprio controle)?
+
+### RBAC centralizado
+Um único motor no núcleo guarda usuários, papéis e permissões e faz **todas** as checagens; os módulos apenas **declaram** quais permissões possuem.
+
+| Prós | Contras |
+|------|---------|
+| **Fonte única da verdade**: um só lugar define quem pode o quê | O núcleo precisa de um ponto de **registro de permissões** para os módulos declararem as suas |
+| **Consistência**: toda tela usa a mesma regra; sem brechas por implementações divergentes | Um motor central mal feito vira **gargalo** de manutenção |
+| **Auditoria e visão únicas**: uma tela mostra todas as permissões de um usuário | — |
+| **Segurança**: "negar por padrão" aplicado no mesmo filtro para tudo | — |
+| **Papéis cruzam módulos**: "Secretaria" tem permissões de vários módulos num só papel | — |
+
+### RBAC por módulo
+Cada módulo implementa e guarda o próprio controle de acesso.
+
+| Prós | Contras |
+|------|---------|
+| Módulo é **autossuficiente** (leva suas regras junto) | **Fragmentação**: N formas diferentes de checar acesso → brechas e inconsistência |
+| Isolamento conceitual forte | **Sem visão única**: impossível responder "o que o usuário X pode fazer?" num lugar só |
+| | Papéis que cruzam módulos ficam **difíceis** (duplicação) |
+| | Auditoria de permissões espalhada; risco de um módulo "esquecer" de checar |
+
+### Recomendação (híbrido: motor central + permissões declaradas pelo módulo)
+
+> **Motor de autorização centralizado no núcleo; definição de permissões descentralizada por módulo.**
+
+- O **núcleo** é dono de usuários, papéis, da associação papel↔permissão e de **todas as checagens** (um só middleware/serviço de autorização). É a fonte única da verdade e garante "negar por padrão".
+- Cada **módulo declara** suas permissões ao ser ativado (ex.: `estoque.ver`, `estoque.editar`), registrando-as no motor central. Ao desativar, essas permissões saem do catálogo **sem** afetar o núcleo nem os outros módulos (ver [03 §4](03-sistema-de-plugins.md)).
+- Papéis podem **combinar** permissões de vários módulos (um papel "Secretaria" reúne permissões de Associados + Eventos + Reservas).
+- **Namespace por módulo** nas permissões (`modulo.recurso.acao`) evita colisão e deixa claro de onde veio cada uma.
+
+Isso entrega o melhor dos dois: **consistência e visão únicas** (centralizado) **sem** acoplar o núcleo a módulos específicos (modular). Um módulo desativado leva suas permissões embora; nada no núcleo quebra.
+
+## 7. Recomendações para o novo sistema
 
 1. **RBAC desde o primeiro dia** — não deixar autorização para depois.
 2. **Separar nitidamente interno × externo** via o conceito de "acesso operacional" (ou equivalente). O portal do associado jamais deve alcançar telas internas.

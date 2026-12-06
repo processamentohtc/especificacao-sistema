@@ -32,6 +32,8 @@ O LivreOS é licenciado sob **AGPL-3.0**. Este repositório e o sistema a ser co
 | 11 | [Requisitos](docs/11-requisitos.md) | Requisitos funcionais e não-funcionais |
 | 12 | [Adaptação para o clube de tênis](docs/12-adaptacao-clube-tenis.md) | O que reusar, mudar, remover e acrescentar |
 | 13 | [Glossário](docs/13-glossario.md) | Termos de domínio |
+| 14 | [UX/UI e experiência](docs/14-ux-ui-e-experiencia.md) | Acessibilidade, linguagem, usabilidade, eficiência e offline |
+| 15 | [Auditoria](docs/15-auditoria.md) | Trilha obrigatória, banco separado, formato legível |
 
 ---
 
@@ -40,7 +42,8 @@ O LivreOS é licenciado sob **AGPL-3.0**. Este repositório e o sistema a ser co
 1. Leia **00** (metodologia/licença) antes de tudo — é a regra do jogo.
 2. Use **01–11** como o modelo de referência já maduro (um ERP real e completo).
 3. Use **12** como o filtro: o clube de tênis não precisa de tudo; ele precisa de um recorte + funcionalidades novas (eventos, inscrições, perfis de associado/parceiro/convidado).
-4. Implemente do zero, na stack escolhida, seguindo os requisitos de **11** e os padrões de **02**.
+4. Trate **14** (experiência) e **15** (auditoria) como **inegociáveis**: público leigo e de alto padrão, e trilha obrigatória de tudo.
+5. Implemente do zero, na stack escolhida, seguindo os requisitos de **11** e os padrões de **02**.
 
 ## Status
 

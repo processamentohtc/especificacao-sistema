@@ -2,6 +2,22 @@
 
 Este é o documento mais importante para o clube: **associados, parceiros e convidados acessam de fora**. O sistema de referência oferece três mecanismos que se traduzem diretamente para essa necessidade.
 
+## 0. O padrão é privado (negar por omissão)
+
+Antes de qualquer detalhe, a regra que rege **todo** o sistema:
+
+> **Tudo é privado por padrão.** Uma página, rota, módulo, campo ou dado só é acessível se **explicitamente** liberado. Na dúvida, nega. Isso vale também para módulos: um módulo novo nasce **fechado** e só abre o que declarar.
+
+As páginas do sistema se classificam em três tipos:
+
+| Tipo | Quem acessa | Exemplos | Regra |
+|------|-------------|----------|-------|
+| **Pública (aberta)** | qualquer pessoa, **sem login** | divulgações, **página de evento**, informativos, calendário público, landing do clube | só conteúdo **institucional/divulgação**; nunca dado pessoal ou operação |
+| **Pública por token** | quem tem o **link único**, sem login | inscrição de convidado, comprovante, confirmação de presença | acesso a **um** recurso específico; auditado; token difícil de adivinhar, com validade |
+| **Privada (padrão)** | **usuário logado**, respeitando o **nível de acesso** (RBAC) | toda a área interna e o portal do associado/parceiro | exige autenticação **e** permissão; é o padrão de tudo que não for explicitamente público |
+
+**Páginas públicas abertas** (divulgação de eventos, informativos) existem para **atrair e informar** — são só leitura, sem dados pessoais, e podem ser cacheadas agressivamente (ver [14 §5.2](14-ux-ui-e-experiencia.md)). A partir do momento em que há **dado pessoal, inscrição ou pagamento**, deixa de ser página aberta e passa a ser **por token** (convidado) ou **privada** (associado logado).
+
 ## 1. Os três modos de acesso externo
 
 ```mermaid

@@ -6,7 +6,19 @@ Descrição **conceitual** do mecanismo de extensibilidade do sistema de referê
 
 Permite adicionar funcionalidades (um novo item de menu, um campo extra num formulário, um relatório, um portal) **sem alterar o código central**. Ao desativar o módulo, o sistema volta ao estado anterior sem quebrar.
 
-Para o clube, isso é opcional: pode-se construir o sistema com **módulos internos bem separados** e só adotar um mecanismo de plugins se houver intenção real de evoluir por partes ou permitir terceiros estenderem.
+Para o clube isto é **essencial**, não opcional: as implementações serão **progressivas** e as **regras de negócio podem mudar** ao longo do caminho. Por isso o sistema deve ser modular de verdade — ligar e desligar partes sem risco para o restante.
+
+### Princípio: módulo desativado não interfere no core
+
+> Um módulo **desativado** (ou nunca instalado) **não pode** afetar o núcleo nem os outros módulos: não aparece no menu, não registra rotas, não roda tarefas, não injeta nada em telas, e suas permissões saem do catálogo. O sistema funciona exatamente como se ele não existisse.
+
+Consequências de projeto:
+
+- O **núcleo não depende de módulo nenhum**: ele só expõe pontos de extensão (hooks) e segue funcionando sozinho.
+- Nenhum módulo chama outro **diretamente**; a comunicação entre módulos é por **eventos/hooks** ou por uma **interface pública estável**. Assim, se o módulo B estiver desligado, o módulo A não quebra — apenas não recebe a reação de B.
+- **Dependências declaradas**: se um módulo realmente precisa de outro, ele declara a dependência no manifesto e o sistema avisa (não deixa ativar quebrado).
+- As **permissões** do módulo são **declaradas ao motor central de RBAC** na ativação e **removidas** na desativação (ver [08 §6](08-permissoes-e-papeis.md)) — sem o núcleo conhecer o módulo pelo nome.
+- **Dados preservados** na desativação (pode reativar); só a desinstalação remove dados (ver §4).
 
 ## 2. Conceitos centrais
 

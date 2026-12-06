@@ -31,27 +31,33 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 ### Acesso externo
 - **RF17** Portal do **associado** (ver inscrições, mensalidades, reservas, dependentes).
 - **RF18** Portal do **parceiro**.
-- **RF19** Página **pública** de inscrição para **convidados** (sem conta).
+- **RF19** Página **pública** de inscrição para **convidados** (sem conta, por token).
 - **RF20** API REST para app/integrações.
+- **RF25** **Páginas públicas de divulgação** (sem login): página do evento, informativos, calendário público, institucional — só leitura, sem dado pessoal (ver [10 §0](10-acesso-externo.md)).
 
 ### Administração
-- **RF21** RBAC com papéis (diretoria, secretaria, financeiro, professor, associado, parceiro).
-- **RF22** **Auditoria** de ações sensíveis (financeiro, cancelamentos, acesso a dados de associados).
+- **RF21** RBAC com papéis (diretoria, secretaria, financeiro, professor, associado, parceiro), com **motor central** e permissões declaradas por módulo (ver [08 §6](08-permissoes-e-papeis.md)).
+- **RF22** **Auditoria obrigatória** de **tudo que altera dados** (e de acessos a dados pessoais), automática, imutável, em **banco separado**, com **descrição legível** para leigos (ver [15](15-auditoria.md)).
 - **RF23** Configurações parametrizáveis (categorias, valores, numeração, status).
-- **RF24** **Notificações** (e-mail/WhatsApp) para confirmação de inscrição, vencimento de mensalidade, lembrete de evento.
+- **RF24** **Notificações** em três canais: **internas** (caixa de avisos no sistema), **push do navegador** (Web Push) e **externas** (e-mail/WhatsApp) — para confirmação de inscrição, vencimento de mensalidade, lembrete de evento (ver [04 §5.4](04-modulos.md)).
+- **RF26** **Arquitetura modular**: ativar/desativar módulos sem afetar o núcleo nem os demais; implementação progressiva (ver [03](03-sistema-de-plugins.md)).
 
 ## 2. Requisitos não funcionais (RNF)
 
 - **RNF01 Segurança**: senhas com hash forte; proteção contra força bruta; CSRF; rate limiting; tokens com expiração/escopo; CAPTCHA em formulários públicos.
-- **RNF02 Isolamento interno × externo**: portal e página pública jamais acessam a área interna; consultas externas sempre filtradas pelo dono.
+- **RNF02 Negar por padrão / isolamento interno × externo**: **tudo é privado por padrão** — página, rota, módulo, campo ou dado só abre se explicitamente liberado (ver [10 §0](10-acesso-externo.md)); portal e página pública jamais acessam a área interna; consultas externas sempre filtradas pelo dono.
 - **RNF03 LGPD**: base legal e consentimento para dados pessoais (associados, dependentes, convidados); política de privacidade; direitos de acesso, correção, exportação e exclusão; minimização de dados; retenção definida; dados **nunca** em parâmetros de URL.
 - **RNF04 Disponibilidade**: hospedagem web ou servidor interno; backup automático do banco e dos anexos.
 - **RNF05 Desempenho**: listagens paginadas; respostas de API ágeis; picos de inscrição em evento suportados.
 - **RNF06 Manutenibilidade**: MVC + camada de serviços; código testável; migrations versionadas; seeds de dados iniciais.
-- **RNF07 Auditabilidade**: trilha de quem fez o quê e quando nas ações sensíveis.
+- **RNF07 Auditabilidade**: trilha obrigatória, automática e imutável de quem fez o quê, quando, de onde (IP/S.O./navegador) e em qual módulo (ver [15](15-auditoria.md)).
 - **RNF08 Licença**: código próprio sob licença permissiva (MIT) ou fechado, sem herdar obrigações AGPL (ver [00](00-metodologia-e-licenca.md)).
-- **RNF09 Acessibilidade e responsividade**: portal e inscrição usáveis em celular.
+- **RNF09 Acessibilidade e responsividade**: **WCAG 2.1 AA**; pensado para público idoso e com baixa visão (contraste, fontes grandes e ajustáveis, alvos amplos, teclado, leitor de tela); portal e inscrição plenamente usáveis no celular (ver [14 §2](14-ux-ui-e-experiencia.md)).
 - **RNF10 Observabilidade**: logs de erro e de integrações (pagamento, mensageria).
+- **RNF11 Linguagem e tom**: comunicação **refinada, educada e polida**, à altura de um público de alto padrão; sem jargão de TI; mensagens de erro humanas e úteis (ver [14 §3](14-ux-ui-e-experiencia.md)).
+- **RNF12 Eficiência, feedback e offline**: nenhuma espera sem feedback de progresso; navegação fluída sem recarregar a página inteira; minimizar requisições (cache, PWA, trabalho offline no possível) (ver [14 §5](14-ux-ui-e-experiencia.md)).
+- **RNF13 Usabilidade por convenção**: seguir padrões conhecidos de design; fluxos curtos, um objetivo por tela, prevenção de erro — pensado para usuários leigos (ver [14 §4](14-ux-ui-e-experiencia.md)).
+- **RNF14 Auditoria isolada**: trilha em **banco de dados separado**, somente leitura pela aplicação, com retenção e backup próprios (ver [15 §4](15-auditoria.md)).
 
 ## 3. Restrições e premissas
 - Uso **interno** do clube + **acesso externo** de associados/parceiros/convidados.
@@ -65,6 +71,8 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - [ ] Portal do associado funcional e isolado da área interna.
 - [ ] Inscrição pública de convidado com cobrança e comprovante.
 - [ ] Geração de mensalidades recorrentes.
-- [ ] Auditoria das ações sensíveis.
+- [ ] Auditoria obrigatória e automática, em banco separado, com descrição legível.
+- [ ] Núcleo modular: um módulo desativado não afeta o core nem os demais.
+- [ ] Acessibilidade (WCAG AA) e feedback de estado verificados em cada tela.
 - [ ] Conformidade LGPD mínima (consentimento, política, exclusão).
 - [ ] Testes automatizados dos fluxos críticos.

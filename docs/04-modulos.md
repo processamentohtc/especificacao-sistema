@@ -148,7 +148,13 @@ Registro de ações sensíveis: **login/acessos**, **acesso a dados de clientes*
 Parâmetros globais (chave-valor), **status de OS**, limites de desconto, termos de garantia, configurações de pedidos/propostas, estoque, notificações e **gestão de plugins**.
 
 ### 5.4 Notificações
-Notificações ao **usuário** (internas) e envios relacionados a **OS** (ex.: avisar o cliente sobre mudança de status). Base para comunicação com o associado.
+Módulo de comunicação do sistema. No clube, deve cobrir **três canais**:
+
+1. **Notificações internas** — uma "caixa de avisos" dentro do sistema (sino com contador, lista de lidas/não lidas), semelhante a **mensagens internas**. Usada para avisar associados e funcionários sobre inscrições confirmadas, mensalidade a vencer, reserva confirmada, mudança em evento, etc.
+2. **Push do navegador** — *push notifications* via Web Push (com consentimento do usuário), para alcançar a pessoa **mesmo com o sistema fechado** (ex.: "Sua vaga no Torneio de Verão foi confirmada"). Requer PWA/Service Worker (ver [14 §5.2](14-ux-ui-e-experiencia.md)).
+3. **Externos** — e-mail e, no futuro, WhatsApp, para confirmações e lembretes (ver [11 RF24](11-requisitos.md)).
+
+Características desejadas: **preferências por usuário** (quais avisos recebe e por qual canal), envio **assíncrono** (fila), modelos de mensagem com a linguagem refinada do clube (ver [14 §3](14-ux-ui-e-experiencia.md)), e registro de entrega. É um **módulo** como os demais — pode evoluir por partes sem afetar o núcleo (ver [03](03-sistema-de-plugins.md)).
 
 ---
 
@@ -158,7 +164,7 @@ Notificações ao **usuário** (internas) e envios relacionados a **OS** (ex.: a
 2. **Catálogo** fornece o que é vendido/aplicado; **Estoque** é movimentado por Operação.
 3. **Operação** (OS/venda/proposta) é onde o valor é gerado; ela cria **títulos** no Financeiro.
 4. **Financeiro** quita títulos em **movimentações**, classificadas por plano/centro.
-5. **RBAC** controla quem faz o quê; **Auditoria** registra o que foi feito; **Notificações** avisam os envolvidos.
+5. **RBAC** controla quem faz o quê (motor central — ver [08 §6](08-permissoes-e-papeis.md)); **Auditoria** registra **tudo** que muda, de forma obrigatória e em banco separado (ver [15](15-auditoria.md)); **Notificações** avisam os envolvidos por canal interno, push e externo.
 6. **Configurações** parametrizam o comportamento (status, limites, numeração) sem mexer no código.
 
 > Para o clube, o eixo "Operação → Financeiro" se traduz em **Inscrição/Reserva → Cobrança**, e "Cadastros" vira o **quadro de associados/parceiros/convidados**. Ver [12](12-adaptacao-clube-tenis.md).

@@ -95,12 +95,15 @@ Independente da stack escolhida, recomenda-se:
 
 1. **MVC + camada de serviços** (regra de negócio fora do controller).
 2. **Transações de banco** em toda operação que grava mais de uma tabela (ex.: inscrição + cobrança + movimentação).
-3. **RBAC desde o início** — papéis para diretoria, funcionários, professores, associados; permissões por recurso.
-4. **Separação clara entre área interna e área externa (portal)** — inclusive em rotas e middlewares.
-5. **API versionada** (`/api/v1/...`) se houver app ou integrações.
-6. **Auditoria** das ações sensíveis (financeiro, cancelamentos, acessos).
-7. **LGPD por design**: minimizar dados, registrar consentimento, permitir exclusão/exportação (ver [11](11-requisitos.md)).
-8. **Extensibilidade** opcional: um mecanismo de módulos/plugins só se o clube realmente for evoluir por partes (ver [03](03-sistema-de-plugins.md)); caso contrário, módulos internos bem separados bastam.
+3. **Negar por padrão**: tudo privado e sem acesso até ser explicitamente liberado (ver [10 §0](10-acesso-externo.md)).
+4. **RBAC central desde o início** — motor único de autorização; permissões declaradas por módulo (ver [08 §6](08-permissoes-e-papeis.md)).
+5. **Separação clara entre área interna e área externa (portal)** — inclusive em rotas e middlewares.
+6. **API versionada** (`/api/v1/...`) se houver app ou integrações.
+7. **Auditoria obrigatória e automática**, em **banco separado** e imutável, capturada numa camada central — não espalhada manualmente (ver [15](15-auditoria.md)).
+8. **Arquitetura modular real**: núcleo independente; módulo desativado não afeta o core nem os demais; implementação progressiva (ver [03](03-sistema-de-plugins.md)).
+9. **Experiência de primeira classe**: acessibilidade (WCAG AA), feedback de estado sempre, eficiência/offline (cache, PWA) e linguagem refinada — tratados como requisitos, não enfeite (ver [14](14-ux-ui-e-experiencia.md)).
+10. **Notificações** multicanal (internas, push, e-mail) como módulo próprio (ver [04 §5.4](04-modulos.md)).
+11. **LGPD por design**: minimizar dados, registrar consentimento, permitir exclusão/exportação (ver [11](11-requisitos.md)).
 
 ## 10. Decisão de stack (em aberto)
 
