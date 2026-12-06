@@ -93,7 +93,7 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 
 1. Criar o **repositório do sistema** (separado desta especificação) e o esqueleto do framework (`src/Kernel`, `composer.json`, bibliotecas da [§11 do doc 16](16-framework-proprio.md)). ✅
 2. Subir o **kernel + auth + RBAC + auditoria** (a fundação) com um módulo "olá mundo". ✅
-3. Implementar o **módulo Associados** (com categorias e dependentes) ✅, depois o **Portal** ✅.
+3. Implementar o **módulo Associados** (cadastro + categorias + dependentes + **edição/exclusão**) ✅, depois o **Portal** ✅.
 4. Fechar o MVP pela Definition of Done e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
 
-> **Estado:** itens 1–2, o cadastro de Associados e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (core do framework + Associados + Portal, com testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**, verificado de ponta a ponta. Falta a **edição/exclusão** de associado e a **auditoria em banco separado** para fechar o MVP. Ordem completa em [18](18-ordem-de-construcao.md).
+> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). Tudo verificado de ponta a ponta. Falta, para fechar o MVP, a **auditoria em banco separado** (hoje em arquivo), o **token Bearer** para API e os itens de **acessibilidade/LGPD**. Ordem completa em [18](18-ordem-de-construcao.md).
