@@ -99,15 +99,11 @@ Entidades novas essenciais: **Associado, Dependente, CategoriaAssociacao, Parcei
 4. **Reserva de quadra**: associado escolhe horário → sistema valida conflito e regra da categoria → confirma.
 5. **Inadimplência**: mensalidade vencida → notifica → após prazo, muda situação e restringe acesso/inscrições.
 
-## 8. Caminhos de implementação (recomendação)
+## 8. Caminho de implementação (decidido)
 
-| Caminho | Quando faz sentido |
-|---------|--------------------|
-| **Laravel novo, do zero** | quer arquitetura forte e feita sob medida; equipe topa a stack |
-| **Base MIT pronta + adaptar** (aureuserp/OSPOS) | quer começar adiante aceitando escopo extra para podar |
-| **PHP puro estruturado** | quer transparência máxima; aceita construir mais infraestrutura |
+**Stack definida:** **PHP puro com framework próprio e enxuto** (PSR + DDD + data-driven, apoiado em bibliotecas consagradas), documentado por si só para a integração futura com outro sistema. Ver [16 — Framework próprio](16-framework-proprio.md) e [02 §10](02-arquitetura.md).
 
-Em todos os casos, **implementar a partir desta spec** (não copiando o LivreOS) e manter licença própria. A decisão de stack deve ser registrada aqui quando tomada.
+Implementar **a partir desta spec** (não copiando o LivreOS), sob **licença própria (MIT)**, escrevendo do zero apenas o **domínio do clube** e reusando bibliotecas PSR maduras para a infraestrutura.
 
 ## 9. Faseamento sugerido (MVP → completo)
 

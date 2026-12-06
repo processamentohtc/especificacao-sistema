@@ -105,12 +105,16 @@ Independente da stack escolhida, recomenda-se:
 10. **Notificações** multicanal (internas, push, e-mail) como módulo próprio (ver [04 §5.4](04-modulos.md)).
 11. **LGPD por design**: minimizar dados, registrar consentimento, permitir exclusão/exportação (ver [11](11-requisitos.md)).
 
-## 10. Decisão de stack (em aberto)
+## 10. Decisão de stack (definida)
 
-| Opção | Prós | Contras |
-|-------|------|---------|
-| **Laravel novo (próprio)** | Arquitetura forte pronta (ORM, auth, filas, validação), ecossistema grande | Curva de framework |
-| **Base MIT já pronta** (ex.: aureuserp/OSPOS) + adaptação | Começa adiante | Herda escopo que não é de clube |
-| **PHP puro estruturado** | Transparência total | Reinventar infraestrutura; risco de inconsistência |
+**Decisão:** **PHP puro com framework próprio e enxuto**, apoiado em bibliotecas consagradas (Composer), seguindo **PSR + DDD + data-driven** e documentado por si só (o sistema terá integração futura com outro sistema). O detalhamento está em [16 — Framework próprio](16-framework-proprio.md).
 
-> A decisão deve considerar quem vai manter o sistema e por quanto tempo. Ver [12](12-adaptacao-clube-tenis.md).
+Opções consideradas e por que não:
+
+| Opção | Por que não foi escolhida |
+|-------|---------------------------|
+| Laravel novo | ótimo, mas traz peso full-stack e convenções de terceiros; menos controle para a integração futura |
+| Base MIT (aureuserp/OSPOS) + adaptação | herda escopo de ERP que não é de clube; amarra a decisões externas |
+| **PHP puro + framework próprio** ✅ | **transparência e controle totais, leve, licença própria, integração futura sob medida — sem reinventar infraestrutura (usa bibliotecas PSR maduras)** |
+
+> O risco (construir infraestrutura) é mitigado usando bibliotecas PSR consagradas para tudo que já é resolvido; escrevemos do zero só o **domínio do clube**. Ver [16](16-framework-proprio.md).
