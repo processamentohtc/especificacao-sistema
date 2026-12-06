@@ -22,7 +22,7 @@ Tudo isso **já sobre o framework próprio**, que é entregue junto (é o item 0
 
 ### 2.0 Fundação (framework) — pré-requisito
 - Kernel: container (PSR-11), pipeline HTTP (PSR-7/15), router, config data-driven.
-- Autenticação (sessão + token), **RBAC central**, **negar por padrão**.
+- Autenticação (sessão + **token Bearer para API** ✅), **RBAC central**, **negar por padrão**.
 - **Auditoria automática** via eventos, em banco separado.
 - Migrations, Unit of Work, fila de jobs, log, cache, envio de e-mail.
 - Layout base acessível (Twig), componentes de UI, feedback de estado.
@@ -96,4 +96,4 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 3. Implementar o **módulo Associados** (cadastro + categorias + dependentes + **edição/exclusão**) ✅, depois o **Portal** ✅.
 4. Fechar o MVP pela Definition of Done e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
 
-> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). A **auditoria** já está em **banco separado e imutável**, com descrição legível e tela de consulta ([15](15-auditoria.md)). Tudo verificado de ponta a ponta. Falta, para fechar o MVP, o **token Bearer** para API e os itens de **acessibilidade/LGPD**. Ordem completa em [18](18-ordem-de-construcao.md).
+> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). A **auditoria** já está em **banco separado e imutável**, com descrição legível e tela de consulta ([15](15-auditoria.md)). Há também **API de integração** com **token Bearer** (`/api/v1/associados`), autorização pelo mesmo RBAC e respostas JSON — a fundação da integração futura ([16](16-framework-proprio.md)). Tudo verificado de ponta a ponta (41 testes + PHPStan limpo). Falta, para fechar o MVP, os itens de **acessibilidade/LGPD**. Ordem completa em [18](18-ordem-de-construcao.md).
