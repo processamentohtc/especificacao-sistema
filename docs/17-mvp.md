@@ -83,7 +83,7 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 - [x] Associado + dependentes + categorias cadastráveis.
 - [x] Portal do associado funcional, **isolado** e com escopo por dono *(responsividade mobile a refinar nas telas)*.
 - [x] Papéis e permissões **semeados** por migration/seed.
-- [x] Auditoria registrando tudo (acessos + eventos de domínio), com descrição legível *(ainda em arquivo; banco separado pendente)*.
+- [x] Auditoria registrando tudo (acessos + eventos de domínio) **em banco separado e imutável**, com descrição legível e tela de consulta.
 - [ ] Acessibilidade (WCAG AA) e feedback de estado verificados nas telas.
 - [ ] LGPD mínimo (consentimento, política, exclusão/exportação).
 - [x] Testes automatizados dos fluxos críticos (cadastro de associado, autorização de área, acesso ao portal).
@@ -96,4 +96,4 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 3. Implementar o **módulo Associados** (cadastro + categorias + dependentes + **edição/exclusão**) ✅, depois o **Portal** ✅.
 4. Fechar o MVP pela Definition of Done e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
 
-> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). Tudo verificado de ponta a ponta. Falta, para fechar o MVP, a **auditoria em banco separado** (hoje em arquivo), o **token Bearer** para API e os itens de **acessibilidade/LGPD**. Ordem completa em [18](18-ordem-de-construcao.md).
+> **Estado:** itens 1–2, o **módulo Associados completo** (cadastro, edição e **exclusão lógica**) e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (23 testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**; a exclusão é **lógica** (preserva histórico e auditoria). A **auditoria** já está em **banco separado e imutável**, com descrição legível e tela de consulta ([15](15-auditoria.md)). Tudo verificado de ponta a ponta. Falta, para fechar o MVP, o **token Bearer** para API e os itens de **acessibilidade/LGPD**. Ordem completa em [18](18-ordem-de-construcao.md).

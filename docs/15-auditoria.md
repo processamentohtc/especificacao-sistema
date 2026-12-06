@@ -1,5 +1,7 @@
 # 15 — Auditoria
 
+> **Estado:** ✅ **implementado** no repositório `processamentohtc/sistema-clube` — trilha obrigatória, automática e imutável (append-only) em **banco separado** (`AUDIT_DB_DSN`), capturada no núcleo (acessos + eventos de domínio), com usuário, data/hora, IP, S.O., navegador, dispositivo, módulo, operação e **descrição legível**, mais uma **tela de consulta** (`/auditoria`, permissão `auditoria.ver`). Detalhes técnicos em `framework-docs/modulos/auditoria.md` e ADR 0003. Pendente: escrita assíncrona (fila), redução de ruído (§5) e exportação (§6).
+
 A auditoria é um **requisito obrigatório e transversal** do sistema do clube: **tudo que altera dados é registrado**, sem exceção e sem depender de o programador "lembrar" de registrar. O objetivo é responder sempre a: **quem fez o quê, quando, de onde e em qual módulo** — de forma que **até um leigo entenda**.
 
 ## 1. Princípios
