@@ -55,5 +55,6 @@ Os transversais (Auth, RBAC, Config, Persistência) **não são telas que se "us
 
 ## 5. Estado da implementação
 
-- ✅ **Core do framework** + **módulo Associados** (fatia vertical) construídos e testados — repositório `processamentohtc/sistema-clube`.
-- ⏳ Próximo: **Portal do associado**; depois Fase 2 (Eventos/Inscrições/Convidados).
+- ✅ **Core do framework** + **módulo Associados** + **Portal** + **Auditoria** + **API (token Bearer)** + **LGPD/acessibilidade** — **MVP completo** no repositório `processamentohtc/sistema-clube`.
+- ✅ **Fase 2 iniciada**: módulo **Eventos** (passo 4 da ordem acima) — cadastro interno + **divulgação pública** dos eventos publicados, com taxa por perfil e exclusão lógica, tudo auditado.
+- ⏳ Próximos incrementos: **Inscrições** (associado logado) → **Inscrição de convidado por token** → **pagamento online** da taxa; depois Convites/páginas públicas, Quadras/Reservas e Relatórios/Integrações.
