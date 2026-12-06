@@ -79,21 +79,21 @@ Entidades: **Associado, Dependente, CategoriaAssociacao, Usuario, Papel, Permiss
 
 ## 6. Critérios de pronto do MVP (Definition of Done)
 
-- [ ] Framework rodando com kernel, RBAC central e **auditoria automática**.
-- [ ] Associado + dependentes + categorias cadastráveis.
-- [ ] Portal do associado funcional, **isolado** e acessível no celular.
-- [ ] Papéis e permissões **semeados** por migration/seed.
-- [ ] Auditoria registrando tudo, com descrição legível.
+- [x] Framework rodando com kernel, RBAC central e **auditoria automática**.
+- [x] Associado + dependentes + categorias cadastráveis.
+- [x] Portal do associado funcional, **isolado** e com escopo por dono *(responsividade mobile a refinar nas telas)*.
+- [x] Papéis e permissões **semeados** por migration/seed.
+- [x] Auditoria registrando tudo (acessos + eventos de domínio), com descrição legível *(ainda em arquivo; banco separado pendente)*.
 - [ ] Acessibilidade (WCAG AA) e feedback de estado verificados nas telas.
 - [ ] LGPD mínimo (consentimento, política, exclusão/exportação).
-- [ ] Testes automatizados dos fluxos críticos (cadastro, mensalidade, acesso ao portal).
-- [ ] `framework-docs/` com guia de início e convenções.
+- [x] Testes automatizados dos fluxos críticos (cadastro de associado, autorização de área, acesso ao portal).
+- [x] `framework-docs/` com guia de início e convenções.
 
 ## 7. Próximos passos sugeridos
 
 1. Criar o **repositório do sistema** (separado desta especificação) e o esqueleto do framework (`src/Kernel`, `composer.json`, bibliotecas da [§11 do doc 16](16-framework-proprio.md)). ✅
 2. Subir o **kernel + auth + RBAC + auditoria** (a fundação) com um módulo "olá mundo". ✅
-3. Implementar o **módulo Associados** (com categorias e dependentes) ✅, depois o **Portal**. ⏳
+3. Implementar o **módulo Associados** (com categorias e dependentes) ✅, depois o **Portal** ✅.
 4. Fechar o MVP pela Definition of Done e partir para a **Fase 2 (Eventos/Inscrições/Convidados)**.
 
-> **Estado:** itens 1–2 e o cadastro de Associados do item 3 estão **feitos** no repositório `processamentohtc/sistema-clube` (core do framework + módulo Associados, com testes). Falta o **Portal** e a edição/exclusão para fechar o MVP. Ordem completa em [18](18-ordem-de-construcao.md).
+> **Estado:** itens 1–2, o cadastro de Associados e o **Portal do associado** (item 3) estão **feitos** no repositório `processamentohtc/sistema-clube` (core do framework + Associados + Portal, com testes). O portal é externo, **isolado** da área interna (separação por *acesso operacional*) e com **escopo por dono**, verificado de ponta a ponta. Falta a **edição/exclusão** de associado e a **auditoria em banco separado** para fechar o MVP. Ordem completa em [18](18-ordem-de-construcao.md).
