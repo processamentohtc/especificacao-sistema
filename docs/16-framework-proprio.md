@@ -131,6 +131,8 @@ Isso reduz código condicional, facilita a parametrização pela secretaria/dire
 
 ## 8. Persistência
 
+> **Decisão atual:** data-mapper próprio sobre **Doctrine DBAL**, sem ORM (ADR 0007 do `sistema-clube`). O texto abaixo é a recomendação original.
+
 - **ORM data-mapper** (entidades puras, mapeadas por fora) — recomendado **Doctrine ORM** (maduro, data-mapper, migrations) ou **Cycle ORM** (mais leve, também DDD-friendly). **Não** usar *active record* (acopla domínio ao banco).
 - **Migrations versionadas** (Doctrine Migrations ou Phinx) — o banco nasce e evolui por script.
 - **Repositórios** expõem intenções do domínio (`porAssociado`, `inadimplentesDoMes`), não SQL cru.
@@ -213,5 +215,18 @@ Preparar desde já, mesmo que só se use depois:
 - **Testes**: unitários no domínio (puros, rápidos), de integração nos casos de uso/repositórios, e **e2e** nos fluxos críticos (inscrição, cobrança) — ver [11 DoD](11-requisitos.md).
 - **CI** rodando estilo + análise + testes a cada mudança.
 - **Imutabilidade** onde fizer sentido (VOs imutáveis; request PSR-7 imutável).
+
+## 15. Evolução planejada do framework
+
+O projeto vai crescer, trocar peças e ser escrito principalmente por IA. Seis decisões preparam o framework para isso. A análise completa, com prós e contras e fases, está no `sistema-clube`, em `framework-docs/planejamento.md`.
+
+| Tema | Decisão | ADR |
+|---|---|---|
+| Entrada do usuário | toda entrada é **hostil**: um leitor único valida e normaliza na chegada; o escape acontece na saída | 0006 |
+| Banco de dados | Doctrine DBAL sem ORM; mesma bateria de testes em SQLite e PostgreSQL | 0007 |
+| Autenticação | um adaptador por meio (senha, chave de acesso, facial); sessão e permissões não mudam | 0008 |
+| Integrações e Delphi 7 | camada de tradução, um dono por informação, troca por filas, adaptador simulado | 0009 |
+| Interface | Bootstrap 5 minificado no repositório, sem CDN, usado por componentes Twig | 0010 |
+| Continuidade | GitHub como fonte de verdade, verificação automática em clone limpo e regras transformadas em testes | 0011 |
 
 > Esta é a base técnica. O **recorte do que construir primeiro** está em [17 — MVP](17-mvp.md).

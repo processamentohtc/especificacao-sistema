@@ -22,6 +22,8 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 3. **Modularidade real** (módulo desligado não afeta o núcleo).
 4. **UX** para público leigo/idoso (**WCAG AA**) e **linguagem refinada**; feedback de estado sempre (doc 14).
 5. **Mensalidades/financeiro FORA do escopo** — só integração de consulta no futuro.
+6. **Entrada hostil**, meios de login e banco substituíveis, legado por camada de tradução, interface sem CDN e
+   independência de máquina (doc 11, RNF15–RNF20; doc 16 §15).
 
 ## 3. Índice (docs/)
 
@@ -36,6 +38,8 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 - **Stack decidida:** PHP + framework próprio (PSR/DDD/data-driven) — doc 16.
 - **Implementação:** **MVP completo** no repo `sistema-clube`; **Fase 2 em andamento** (Eventos,
   Inscrições, Convidado por token e Pagamentos prontos; falta o provedor de pagamento real) — escopo em `docs/17` §3, ordem em `docs/18`.
+
+- **Próximo trabalho:** fases E0–E6 do `framework-docs/planejamento.md`, no `sistema-clube`.
 
 ## 5. Ao editar
 
