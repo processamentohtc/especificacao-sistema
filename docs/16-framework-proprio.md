@@ -218,15 +218,17 @@ Preparar desde já, mesmo que só se use depois:
 
 ## 15. Evolução planejada do framework
 
-O projeto vai crescer, trocar peças e ser escrito principalmente por IA. Seis decisões preparam o framework para isso. A análise completa, com prós e contras e fases, está no `sistema-clube`, em `framework-docs/planejamento.md`.
+O projeto vai crescer, trocar peças e ser escrito principalmente por IA. Oito decisões preparam o framework para isso. A análise completa, com prós e contras e fases, está no `sistema-clube`, em `framework-docs/planejamento.md`.
 
 | Tema | Decisão | ADR |
 |---|---|---|
 | Entrada do usuário | toda entrada é **hostil**: um leitor único valida e normaliza na chegada; o escape acontece na saída | 0006 |
 | Banco de dados | Doctrine DBAL sem ORM; mesma bateria de testes em SQLite e PostgreSQL | 0007 |
-| Autenticação | um adaptador por meio (senha, chave de acesso, facial); sessão e permissões não mudam | 0008 |
-| Integrações e Delphi 7 | camada de tradução, um dono por informação, troca por filas, adaptador simulado | 0009 |
+| Autenticação | um adaptador por meio (senha, chave de acesso); sessão e permissões não mudam | 0008 |
+| Confirmação facial | porta própria para confirmar ações; compara com a pessoa indicada; sem guardar a foto; construção futura | 0012 |
+| Integrações e Delphi 7 (Firebird) | base preparada, sem conexão por enquanto: camada de tradução, um dono por informação, troca por filas, adaptador simulado | 0009 |
 | Interface | Bootstrap 5 minificado no repositório, sem CDN, usado por componentes Twig | 0010 |
 | Continuidade | GitHub como fonte de verdade, verificação automática em clone limpo e regras transformadas em testes | 0011 |
+| Hospedagem | no clube ou fora, com o mesmo código, HTTPS e um só endereço | 0013 |
 
 > Esta é a base técnica. O **recorte do que construir primeiro** está em [17 — MVP](17-mvp.md).
