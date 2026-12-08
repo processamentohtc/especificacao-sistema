@@ -62,7 +62,7 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - **RNF14 Auditoria isolada**: trilha em **banco de dados separado**, somente leitura pela aplicação, com retenção e backup próprios (ver [15 §4](15-auditoria.md)).
 - **RNF15 Entrada hostil**: todo dado externo (pessoas, provedores, outros sistemas) é validado, normalizado e limitado na chegada, e escapado na saída conforme o destino (ver [16 §15](16-framework-proprio.md)).
 - **RNF16 Meios de autenticação substituíveis**: senha, chave de acesso e outros convivem, sem alterar o núcleo nem as permissões.
-- **RNF17 Banco substituível**: trocar entre os bancos suportados é configuração, comprovada por testes em cada um.
+- **RNF17 Banco substituível**: trocar entre os bancos suportados (SQLite, PostgreSQL e MariaDB) é configuração, comprovada por testes em cada um.
 - **RNF18 Convivência com o legado**: integração com o sistema em Delphi 7 (banco Firebird, que controla as mensalidades) por camada de tradução; a queda de um não derruba o outro; cada informação tem um único sistema dono.
 - **RNF19 Interface sem terceiros**: Bootstrap 5 servido pelo próprio sistema; nenhuma tela depende de CDN.
 - **RNF20 Independência de máquina**: um clone limpo do repositório basta para continuar o projeto em outro computador ou conta.

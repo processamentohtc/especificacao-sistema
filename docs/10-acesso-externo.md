@@ -64,7 +64,7 @@ Token Bearer, JSON padronizado, permissões por recurso (ver [09](09-api-rest.md
 2. **Menor privilégio**: o externo só vê e faz o estritamente necessário.
 3. **Escopo por dono**: toda consulta do portal é filtrada pelo "dono" (o associado logado) — nunca retornar dados de terceiros.
 4. **Tokens públicos**: únicos, difíceis de adivinhar, idealmente com **validade** e escopo a um único recurso/ação; acesso auditado; considerar expiração e revogação.
-5. **Proteções**: rate limiting em login e em endpoints públicos; CSRF nas ações web; CAPTCHA em formulários públicos de inscrição para conter abuso. *(Estado: CSRF ✅ no `sistema-clube`, por verificação de origem em toda ação de escrita; limite de tentativas ✅ no login e na inscrição de convidado; CAPTCHA só se o limite não bastar.)*
+5. **Proteções**: rate limiting em login e em endpoints públicos; CSRF nas ações web; CAPTCHA em formulários públicos de inscrição para conter abuso. *(Estado: CSRF ✅ no `sistema-clube`, por verificação de origem em toda ação de escrita; limite de tentativas ✅ no login e na inscrição de convidado, com aviso à equipe quando convidados são barrados; CAPTCHA só se o limite não bastar.)*
 6. **LGPD**: dados pessoais de convidados coletados na inscrição exigem base legal, consentimento e política clara (ver [11](11-requisitos.md)).
 
 ## 3. Mapeamento para os perfis do clube

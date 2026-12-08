@@ -223,7 +223,7 @@ O projeto vai crescer, trocar peças e ser escrito principalmente por IA. Oito d
 | Tema | Decisão | ADR |
 |---|---|---|
 | Entrada do usuário | toda entrada é **hostil**: um leitor único valida e normaliza na chegada; o escape acontece na saída | 0006 |
-| Banco de dados | Doctrine DBAL sem ORM; mesma bateria de testes em SQLite e PostgreSQL | 0007 |
+| Banco de dados | Doctrine DBAL sem ORM; mesma bateria de testes em SQLite, PostgreSQL e MariaDB | 0007 |
 | Autenticação | um adaptador por meio (senha, chave de acesso); sessão e permissões não mudam | 0008 |
 | Confirmação facial | porta própria para confirmar ações; compara com a pessoa indicada; sem guardar a foto; construção futura | 0012 |
 | Integrações e Delphi 7 (Firebird) | base preparada, sem conexão por enquanto: camada de tradução, um dono por informação, troca por filas, adaptador simulado | 0009 |
