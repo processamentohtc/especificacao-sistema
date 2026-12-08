@@ -56,5 +56,5 @@ Os transversais (Auth, RBAC, Config, Persistência) **não são telas que se "us
 ## 5. Estado da implementação
 
 - ✅ **Core do framework** + **módulo Associados** + **Portal** + **Auditoria** + **API (token Bearer)** + **LGPD/acessibilidade** — **MVP completo** no repositório `processamentohtc/sistema-clube`.
-- ✅ **Fase 2 em andamento** (passo 4 da ordem acima): módulo **Eventos** (cadastro interno + **divulgação pública**, taxa por perfil, exclusão lógica) e módulo **Inscrições** — **associado logado** (portal, escopo por dono, lista de espera, cancelamento) e **convidado por token** (página pública, sem conta, com LGPD e comprovante); a gestão vê os inscritos e gera o link de convite. Tudo auditado.
-- ⏳ Próximo incremento: **pagamento online** da taxa; depois páginas públicas de divulgação ampliadas, Quadras/Reservas e Relatórios/Integrações.
+- ✅ **Fase 2 em andamento** (passo 4 da ordem acima): módulo **Eventos** (cadastro interno + **divulgação pública**, taxa por perfil, exclusão lógica) e módulo **Inscrições** — **associado logado** (portal, escopo por dono, lista de espera, cancelamento) e **convidado por token** (página pública, sem conta, com LGPD e comprovante); a gestão vê os inscritos e gera o link de convite. O módulo **Pagamentos** cobra a taxa online e confirma a inscrição, por enquanto com **provedor simulado** (só desenvolvimento). Tudo auditado.
+- ⏳ Falta na Fase 2: ligar o **provedor de pagamento real** (escolha do clube). Depois: páginas públicas de divulgação ampliadas, Quadras/Reservas e Relatórios/Integrações.

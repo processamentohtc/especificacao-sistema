@@ -96,4 +96,15 @@ sequenceDiagram
     S->>S: Registra acesso (auditoria) e notifica a secretaria
 ```
 
+**Regras do pagamento (implementadas no `sistema-clube`):**
+
+- Só o **aviso autenticado** do provedor confirma o pagamento; a volta da pessoa ao site não confirma nada.
+- O mesmo aviso recebido duas vezes não tem efeito, e cada inscrição tem no máximo **uma cobrança em aberto**.
+- Valor diferente do cobrado não confirma a inscrição e fica registrado na auditoria.
+- Dinheiro recebido para inscrição cancelada ou já paga é sinalizado à gestão para **avaliar devolução**.
+- O convidado tem um **comprovante em endereço próprio** (código não adivinhável), por onde também paga.
+- Dados de cartão ou conta nunca passam pelo sistema.
+
+> Ainda não implementado deste fluxo: o provedor real (hoje há um simulado, só para desenvolvimento) e o aviso à secretaria (depende de Notificações).
+
 Este fluxo reúne os três mecanismos (token público + geração de cobrança + integração) e é o **coração** do requisito do clube: acesso externo de associados, parceiros e convidados para inscrição em eventos.

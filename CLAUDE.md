@@ -34,8 +34,8 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 
 - **Especificação:** ✅ documentada (00–18).
 - **Stack decidida:** PHP + framework próprio (PSR/DDD/data-driven) — doc 16.
-- **Implementação:** **MVP completo** no repo `sistema-clube`; **próximo é a Fase 2** (Eventos +
-  Inscrições + Convidado por token + pagamento online) — escopo em `docs/17` §3, ordem em `docs/18`.
+- **Implementação:** **MVP completo** no repo `sistema-clube`; **Fase 2 em andamento** (Eventos,
+  Inscrições, Convidado por token e Pagamentos prontos; falta o provedor de pagamento real) — escopo em `docs/17` §3, ordem em `docs/18`.
 
 ## 5. Ao editar
 
