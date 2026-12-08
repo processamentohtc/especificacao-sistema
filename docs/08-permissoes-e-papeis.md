@@ -1,5 +1,7 @@
 # 08 — Permissões e Papéis (RBAC)
 
+> **Estado (08/12/2026):** ✅ telas de usuários, papéis e permissões no `sistema-clube`. Ninguém concede o que não tem nem muda o próprio acesso; a pessoa cria a própria senha por um link de uso único (ADR 0019 do `sistema-clube`).
+
 Modelo de controle de acesso do sistema de referência e recomendação para o novo sistema.
 
 ## 1. Conceitos
