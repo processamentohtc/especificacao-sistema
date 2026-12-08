@@ -159,7 +159,7 @@ Módulo de comunicação do sistema. No clube, deve cobrir **três canais**:
 - **Entre usuários da empresa:** registro, documentação e acompanhamento de processos internos. A mensagem pode ficar ligada a um registro e não se apaga.
 - **Secretaria ↔ associado:** pouco uso; a conversa do dia a dia continua no WhatsApp.
 
-Regras e perguntas em aberto no ADR 0017 do `sistema-clube`. Depende de um cadastro de **setores e responsáveis**. Setores atuais: Secretaria, Portaria, Limpeza, Cozinha, Bar, Manutenção e Quadras; o clube precisa poder criar outros.
+Regras e perguntas em aberto no ADR 0017 do `sistema-clube`. Depende dos **setores** (módulo pronto no `sistema-clube`) e dos **responsáveis** por eles, a definir. Setores atuais: Secretaria, Portaria, Limpeza, Cozinha, Bar, Manutenção e Quadras; o clube precisa poder criar outros.
 
 Características desejadas: **preferências por usuário** (quais avisos recebe e por qual canal), envio **assíncrono** (fila), modelos de mensagem com a linguagem refinada do clube (ver [14 §3](14-ux-ui-e-experiencia.md)), e registro de entrega. É um **módulo** como os demais — pode evoluir por partes sem afetar o núcleo (ver [03](03-sistema-de-plugins.md)).
 

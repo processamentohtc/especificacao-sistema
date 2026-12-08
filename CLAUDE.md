@@ -39,7 +39,7 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 - **Implementação:** **MVP completo** no repo `sistema-clube`; **Fase 2 em andamento** (Eventos,
   Inscrições, Convidado por token e Pagamentos prontos; falta o provedor de pagamento real) — escopo em `docs/17` §3, ordem em `docs/18`.
 
-- **Próximo trabalho:** etapa E5.3 em diante (E5.1 e E5.2 concluídas: design system, identidade do Harmonia e telas do associado e do convidado) do `framework-docs/planejamento.md`, no `sistema-clube`.
+- **Próximo trabalho:** a "ordem sugerida" (concluídas: E5.1, E5.2 e E8, que dá a cada módulo a própria pasta e um gerador) do `framework-docs/planejamento.md`, no `sistema-clube`.
 
 ## 5. Ao editar
 
