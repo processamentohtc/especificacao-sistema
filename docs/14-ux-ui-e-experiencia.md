@@ -49,7 +49,7 @@ Seguir convenções conhecidas reduz a curva de aprendizado:
 - **Padrões de mercado** para datas, telefone, moeda, CPF (máscaras e formatos brasileiros).
 - **Estados vazios** explicativos ("Você ainda não tem inscrições. Veja os próximos eventos.") em vez de telas em branco.
 - **Prevenção de erro** antes de correção: desabilitar o que não se pode fazer, confirmar o que é irreversível.
-- **Responsivo de verdade**: o portal e a inscrição pública precisam funcionar bem no **celular** (maioria dos acessos externos).
+- **Celular primeiro**: as telas são usadas principalmente no **celular**, e boa parte das pessoas tem **iPhone** (informado pelo clube em 08/12/2026). Cada tela é pensada primeiro para ele; o computador acrescenta. Regras propostas no ADR 0014 do `sistema-clube`.
 
 ## 5. Eficiência e fluidez (feedback sempre)
 
