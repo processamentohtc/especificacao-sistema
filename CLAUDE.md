@@ -39,7 +39,7 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 - **Implementação:** **MVP completo** no repo `sistema-clube`; **Fase 2 em andamento** (Eventos,
   Inscrições, Convidado por token e Pagamentos prontos; falta o provedor de pagamento real) — escopo em `docs/17` §3, ordem em `docs/18`.
 
-- **Próximo trabalho:** fases E4–E7 do `framework-docs/planejamento.md`, no `sistema-clube`.
+- **Próximo trabalho:** fases E5–E7 do `framework-docs/planejamento.md`, no `sistema-clube`.
 
 ## 5. Ao editar
 
