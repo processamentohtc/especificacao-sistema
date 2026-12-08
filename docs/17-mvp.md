@@ -54,6 +54,7 @@ Tudo isso **já sobre o framework próprio**, que é entregue junto (é o item 0
 | **Fase 2** | **Eventos + Inscrições** (associado logado e **convidado por token**) + **gateway de pagamento online** (taxa de evento) | é o "coração" do pedido original; **em andamento** — **Eventos ✅**, **Inscrição do associado logado ✅** e **Inscrição de convidado por token ✅** (link público, sem conta, com LGPD e comprovante); **pagamento online** pronto com provedor simulado — falta ligar o **provedor real** |
 | **Fase 2** | **Páginas públicas** de divulgação de eventos/informativos | depende do módulo Eventos |
 | **Fase 3** | **Reservas de quadra/espaço** (calendário, anti-conflito, regras por categoria) | |
+| **Fase 3** | **Mensagens e avisos internos** (como e-mails internos, não chat; ver [04 §5.4](04-modulos.md)) | pede cadastro de setores e responsáveis |
 | **Fase 3** | **Notificações** push e WhatsApp (no MVP, só e-mail e internas básicas) | |
 | **Fase 4** | **API pública completa** + app do associado + integrações (catraca, **sistema financeiro**) | API-first já previsto no framework |
 

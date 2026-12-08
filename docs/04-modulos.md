@@ -154,6 +154,13 @@ Módulo de comunicação do sistema. No clube, deve cobrir **três canais**:
 2. **Push do navegador** — *push notifications* via Web Push (com consentimento do usuário), para alcançar a pessoa **mesmo com o sistema fechado** (ex.: "Sua vaga no Torneio de Verão foi confirmada"). Requer PWA/Service Worker (ver [14 §5.2](14-ux-ui-e-experiencia.md)).
 3. **Externos** — e-mail e, no futuro, WhatsApp, para confirmações e lembretes (ver [11 RF24](11-requisitos.md)).
 
+**Mensagens internas (definido pelo clube em 08/12/2026):** funcionam como **e-mails internos**, no modelo do Adianti Framework, e **não como chat em tempo real**. Três usos:
+- **Sistema → usuários:** avisos gerados por um fato ("o funcionário X realizou o pedido de compra nº 1213"), entregues ao **responsável do setor**, com acesso direto ao registro.
+- **Entre usuários da empresa:** registro, documentação e acompanhamento de processos internos. A mensagem pode ficar ligada a um registro e não se apaga.
+- **Secretaria ↔ associado:** pouco uso; a conversa do dia a dia continua no WhatsApp.
+
+Regras e perguntas em aberto no ADR 0017 do `sistema-clube`. Depende de um cadastro de **setores e responsáveis**.
+
 Características desejadas: **preferências por usuário** (quais avisos recebe e por qual canal), envio **assíncrono** (fila), modelos de mensagem com a linguagem refinada do clube (ver [14 §3](14-ux-ui-e-experiencia.md)), e registro de entrega. É um **módulo** como os demais — pode evoluir por partes sem afetar o núcleo (ver [03](03-sistema-de-plugins.md)).
 
 ---

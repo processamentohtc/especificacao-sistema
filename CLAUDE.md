@@ -39,7 +39,7 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 - **Implementação:** **MVP completo** no repo `sistema-clube`; **Fase 2 em andamento** (Eventos,
   Inscrições, Convidado por token e Pagamentos prontos; falta o provedor de pagamento real) — escopo em `docs/17` §3, ordem em `docs/18`.
 
-- **Próximo trabalho:** etapa E5.2 em diante (E5.1, a base visual para celular, está publicada e aguarda teste em um iPhone) do `framework-docs/planejamento.md`, no `sistema-clube`.
+- **Próximo trabalho:** etapa E5.2 em diante (E5.1 concluída: base para celular, design system e identidade do Harmonia) do `framework-docs/planejamento.md`, no `sistema-clube`.
 
 ## 5. Ao editar
 
