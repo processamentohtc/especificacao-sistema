@@ -55,7 +55,7 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - **RNF07 Auditabilidade**: trilha obrigatória, automática e imutável de quem fez o quê, quando, de onde (IP/S.O./navegador) e em qual módulo (ver [15](15-auditoria.md)).
 - **RNF08 Licença**: código próprio sob licença permissiva (MIT) ou fechado, sem herdar obrigações AGPL (ver [00](00-metodologia-e-licenca.md)).
 - **RNF09 Acessibilidade e responsividade**: **WCAG 2.1 AA**; pensado para público idoso e com baixa visão (contraste, fontes grandes e ajustáveis, alvos amplos, teclado, leitor de tela); portal e inscrição plenamente usáveis no celular (ver [14 §2](14-ux-ui-e-experiencia.md)).
-- **RNF23 Celular primeiro**: todas as telas são desenhadas primeiro para o celular, com o **iPhone (Safari)** como referência de teste; nenhuma rola para o lado a partir de 320 px *(regras propostas, aguardando aprovação)*.
+- **RNF23 Celular primeiro**: todas as telas são desenhadas primeiro para o celular, com o **iPhone (Safari)** como referência de teste; nenhuma rola para o lado a partir de 320 px. Todo campo de senha tem o botão de mostrar e ocultar.
 - **RNF10 Observabilidade**: logs de erro e de integrações (pagamento, mensageria).
 - **RNF11 Linguagem e tom**: comunicação **refinada, educada e polida**, à altura de um público de alto padrão; sem jargão de TI; mensagens de erro humanas e úteis (ver [14 §3](14-ux-ui-e-experiencia.md)).
 - **RNF12 Eficiência, feedback e offline**: nenhuma espera sem feedback de progresso; navegação fluída sem recarregar a página inteira; minimizar requisições (cache, PWA, trabalho offline no possível) (ver [14 §5](14-ux-ui-e-experiencia.md)).
