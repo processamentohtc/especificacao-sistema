@@ -84,6 +84,6 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - [ ] Geração de mensalidades recorrentes.
 - [ ] Auditoria obrigatória e automática, em banco separado, com descrição legível.
 - [ ] Núcleo modular: um módulo desativado não afeta o core nem os demais.
-- [ ] Acessibilidade (WCAG AA) e feedback de estado verificados em cada tela.
+- [x] Acessibilidade (WCAG AA) e feedback de estado verificados em cada tela *(por testes automáticos; falta o uso com leitor de tela por pessoas)*.
 - [ ] Conformidade LGPD mínima (consentimento, política, exclusão).
 - [ ] Testes automatizados dos fluxos críticos.

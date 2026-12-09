@@ -39,7 +39,7 @@ texto **independente**, a partir do estudo do ERP **LivreOS** (licenciado **AGPL
 - **Implementação:** **MVP completo** no repo `sistema-clube`; **Fase 2 em andamento** (Eventos,
   Inscrições, Convidado por token e Pagamentos prontos; falta o provedor de pagamento real) — escopo em `docs/17` §3, ordem em `docs/18`.
 
-- **Próximo trabalho:** a "ordem sugerida" (concluídas: E5.1, E5.2, E8, que dá a cada módulo a própria pasta e um gerador; E7.1, com as telas de usuários e papéis, E5.4, com a auditoria detalhada, E5.3, com as telas da equipe, E6, com a base de integração, e E7, pronta para publicar) do `framework-docs/planejamento.md`, no `sistema-clube`.
+- **Próximo trabalho:** a "ordem sugerida" (concluídas: E5.1, E5.2, E8, que dá a cada módulo a própria pasta e um gerador; E7.1, com as telas de usuários e papéis, E5.4, com a auditoria detalhada, E5.3, com as telas da equipe, E6, com a base de integração, E7, pronta para publicar, e E5.5, com a acessibilidade; a fundação está concluída) do `framework-docs/planejamento.md`, no `sistema-clube`.
 
 ## 5. Ao editar
 
