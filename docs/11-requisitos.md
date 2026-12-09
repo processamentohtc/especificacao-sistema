@@ -64,7 +64,7 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - **RNF15 Entrada hostil**: todo dado externo (pessoas, provedores, outros sistemas) é validado, normalizado e limitado na chegada, e escapado na saída conforme o destino (ver [16 §15](16-framework-proprio.md)).
 - **RNF16 Meios de autenticação substituíveis**: senha, chave de acesso e outros convivem, sem alterar o núcleo nem as permissões. A exigência de um segundo fator é configurável por papel.
 - **RNF17 Banco substituível**: trocar entre os bancos suportados (SQLite, PostgreSQL e MariaDB) é configuração, comprovada por testes em cada um.
-- **RNF18 Convivência com o legado**: integração com o sistema em Delphi 7 (banco Firebird, que controla as mensalidades) por camada de tradução; a queda de um não derruba o outro; cada informação tem um único sistema dono.
+- **RNF18 Convivência com o legado**: integração com o sistema em Delphi 7 (banco Firebird, que controla as mensalidades) por camada de tradução; a queda de um não derruba o outro; cada informação tem um único sistema dono. *(Base pronta no `sistema-clube`, com simulador; a ligação real aguarda o clube.)*
 - **RNF19 Interface sem terceiros**: Bootstrap 5 servido pelo próprio sistema; nenhuma tela depende de CDN.
 - **RNF20 Independência de máquina**: um clone limpo do repositório basta para continuar o projeto em outro computador ou conta.
 - **RNF21 Confirmação de identidade em ações**: associado ou dependente confirma um pedido ou uma inscrição sem senha, inclusive por rosto no futuro. A foto nunca é guardada; o código do rosto é dado sensível (LGPD) e fica cifrado e separado; sempre há alternativa; menores dependem do responsável.

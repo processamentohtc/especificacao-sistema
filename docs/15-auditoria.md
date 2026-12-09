@@ -4,7 +4,9 @@
 >
 > **Guarda definida pelo clube (08/12/2026): 5 anos**, inclusive do antes e depois. Depois disso, os registros são descartados por um comando no servidor, única exceção ao "nunca apagar".
 >
-> **Pendente:** agendar a conferência e o descarte (etapa E7), gravação por fila (§4), filtro por IP e alertas (§6).
+> A conferência diária e o descarte rodam sozinhos pelas tarefas automáticas.
+>
+> **Pendente:** gravação por fila (§4), filtro por IP e alertas (§6).
 
 A auditoria é um **requisito obrigatório e transversal** do sistema do clube: **tudo que altera dados é registrado**, sem exceção e sem depender de o programador "lembrar" de registrar. O objetivo é responder sempre a: **quem fez o quê, quando, de onde e em qual módulo** — de forma que **até um leigo entenda**.
 

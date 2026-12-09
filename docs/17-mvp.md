@@ -39,7 +39,7 @@ Tudo isso **já sobre o framework próprio**, que é entregue junto (é o item 0
 - Ver **seus** dados cadastrais e **dependentes**.
 - Escopo por dono: jamais vê dado de terceiros nem telas internas.
 - Responsivo e acessível (celular em primeiro lugar).
-- *(A situação de mensalidade poderá ser exibida no futuro, via integração com o sistema financeiro atual — fora do MVP.)*
+- *(A situação das mensalidades já tem tela no portal e na ficha, com um simulador. A ligação com o sistema financeiro atual aguarda decisão do clube.)*
 
 ### 2.3 Administração
 - **Usuários, papéis e permissões** (motor central), com papéis semeados: **Administrador, Secretaria, Associado (portal)**.
