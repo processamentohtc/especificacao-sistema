@@ -17,8 +17,8 @@ Requisitos consolidados para o **novo sistema do clube**, derivados do estudo de
 - **RF08** Emitir **comprovante** de inscrição e confirmação de vaga.
 
 ### Reservas (quadras/espaços) — opcional conforme escopo
-- **RF09** Reservar quadras/espaços por horário, respeitando regras por categoria.
-- **RF10** Evitar conflito de horário (dupla reserva).
+- **RF09** Reservar quadras/espaços por horário, respeitando regras por categoria. *(✅ reservas por horário, com antecedência, limite por pessoa e prazo para cancelar ajustáveis; regras por categoria ainda não, à espera do clube)*
+- **RF10** Evitar conflito de horário (dupla reserva). *(✅ garantido pelo banco, por meia hora ocupada)*
 
 ### Financeiro
 > **Escopo:** **mensalidades e financeiro geral permanecem no sistema atual da empresa + banco** — não serão reconstruídos. O nosso sistema trata apenas a **taxa de evento** (Fase 2) e, no futuro, **integra** (consulta) o sistema financeiro. Os itens abaixo descrevem o modelo de referência; marcados com *(externo)* quando ficam fora da construção.
